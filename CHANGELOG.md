@@ -2,6 +2,12 @@
 
 ## Unreleased
 
+### Added
+- New extension logo (curly braces around a call waveform) for the Marketplace listing.
+
+### Changed
+- Replaced the Activity Bar icon with an original design.
+
 ### Documentation
 - Rewrote the README around the call-log debugging workflow: inspect call and SMS logs, copy a call's request/response events as JSON with **Copy All**, and paste them into your own AI assistant.
 - Documented what **Copy All** includes and excludes, and added guidance on reviewing data before pasting it into third-party services.

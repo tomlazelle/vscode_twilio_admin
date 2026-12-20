@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256" role="img" aria-label="Twilio Admin logo: curly braces around a call waveform">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#1E293B"/>
+      <stop offset="1" stop-color="#0B1020"/>
+    </linearGradient>
+    <linearGradient id="wave" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#5EEAD4"/>
+      <stop offset="1" stop-color="#38BDF8"/>
+    </linearGradient>
+  </defs>
+  <rect width="256" height="256" rx="48" fill="url(#bg)"/>
+  <!-- curly braces -->
+  <g fill="none" stroke="#F8FAFC" stroke-width="14" stroke-linecap="round" stroke-linejoin="round">
+    <path d="M86 52 C66 52 62 62 62 80 L62 104 C62 116 56 124 44 128 C56 132 62 140 62 152 L62 176 C62 194 66 204 86 204"/>
+    <path d="M170 52 C190 52 194 62 194 80 L194 104 C194 116 200 124 212 128 C200 132 194 140 194 152 L194 176 C194 194 190 204 170 204"/>
+  </g>
+  <!-- call waveform -->
+  <g fill="url(#wave)">
+    <rect x="97"  y="108" width="12" height="40"  rx="6"/>
+    <rect x="115" y="86"  width="12" height="84"  rx="6"/>
+    <rect x="133" y="70"  width="12" height="116" rx="6"/>
+    <rect x="151" y="96"  width="12" height="64"  rx="6"/>
+  </g>
+</svg>

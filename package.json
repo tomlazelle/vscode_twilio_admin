@@ -4,6 +4,7 @@
   "description": "Inspect Twilio call logs, copy JSON diagnostics, and manage phone numbers and webhooks directly in VS Code.",
   "version": "1.0.5",
   "publisher": "ThomasLaZelle",
+  "icon": "resources/icon.png",
   "engines": {
     "vscode": "^1.85.0"
   },
