@@ -58,7 +58,7 @@ Press `F5` to launch an Extension Development Host. The extension activates auto
 ### Tests
 
 ```bash
-# Unit tests (FileStore, SecretStore)
+# Unit tests (FileStore, SecretStore, LogsService, TwilioService)
 npm test
 
 # Integration tests (requires VS Code)
@@ -71,7 +71,7 @@ npm run test:integration
 npm run package
 ```
 
-Produces `twilio-admin-0.1.0.vsix` in the project root.
+Produces `twilio-admin-<version>.vsix` (for example `twilio-admin-1.0.5.vsix`) in the project root.
 
 ## CI and release
 
@@ -80,6 +80,7 @@ This repository uses two GitHub Actions workflows for releases:
 - `.github/workflows/semantic-release.yml`
     - Trigger: push to `main`
     - Runs `semantic-release` to compute the next release, update changelog/version metadata, and publish a GitHub release.
+    - **Note:** this repository's default branch is `master`, so this workflow does not currently run. Releases are created manually (for example `gh release create v1.0.5 --target master --generate-notes`), which triggers the artifact workflow below.
 
 - `.github/workflows/release-artifact.yml`
     - Trigger: published release (and manual `workflow_dispatch`)
@@ -102,7 +103,8 @@ src/
 ├── extension.ts              # Activation entry point
 ├── types/
 │   ├── models.ts             # Domain interfaces and data shapes
-│   └── messages.ts           # Webview ↔ extension message protocol
+│   ├── messages.ts           # Webview ↔ extension message protocol
+│   └── typography.ts         # Font size setting types
 ├── store/
 │   ├── fileStore.ts          # JSON persistence via vscode.workspace.fs
 │   └── secretStore.ts        # AES-256-GCM credential encryption
@@ -116,6 +118,7 @@ src/
 │   ├── bookmarksTreeProvider.ts
 │   └── tagsTreeProvider.ts
 ├── panels/
+│   ├── accountFormPanel.ts
 │   ├── bookmarkDetailPanel.ts
 │   └── numberBrowserPanel.ts
 ├── commands/
@@ -123,18 +126,23 @@ src/
 │   ├── bookmarkCommands.ts
 │   └── credentialCommands.ts
 └── util/
+    ├── logEntrySorting.ts    # Log entry ordering
     ├── logger.ts             # Output channel with secret redaction
+    ├── migration.ts          # Storage schema migration runner
     ├── nonce.ts              # CSP nonce generation
-    └── migration.ts          # Storage schema migration runner
+    └── uiTypographySettings.ts # Reads font size settings
 webview-ui/
 └── src/
+    ├── accountForm/          # Add/edit account form UI
     ├── bookmarkDetail/       # Bookmark detail panel UI
     └── numberBrowser/        # Number browser panel UI
 test/
 ├── __mocks__/vscode.ts       # VS Code API mock for unit tests
 └── unit/
     ├── fileStore.test.ts
-    └── secretStore.test.ts
+    ├── logsService.test.ts
+    ├── secretStore.test.ts
+    └── twilioService.test.ts
 ```
 
 ## Credential security (details)
