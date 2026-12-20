@@ -11,7 +11,7 @@ import type {
 // ── Zod schemas ───────────────────────────────────────────────────────────────
 
 const SubaccountSchema = z.object({
-  id: z.string().uuid(),
+  id: z.guid(),
   friendlyName: z.string().min(1),
   accountSid: z.string().min(1),
   createdAt: z.string(),
@@ -19,8 +19,8 @@ const SubaccountSchema = z.object({
 });
 
 const BookmarkSchema = z.object({
-  id: z.string().uuid(),
-  subaccountId: z.string().uuid(),
+  id: z.guid(),
+  subaccountId: z.guid(),
   phoneNumberSid: z.string().min(1),
   phoneNumber: z.string().min(1),
   label: z.string().min(1),
