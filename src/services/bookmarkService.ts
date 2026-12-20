@@ -1,4 +1,4 @@
-import { v4 as uuidv4 } from 'uuid';
+import { randomUUID } from 'crypto';
 import type { BookmarkRecord } from '../types/models.js';
 import type { FileStore } from '../store/fileStore.js';
 
@@ -58,7 +58,7 @@ export class BookmarkService {
   async add(input: AddBookmarkInput): Promise<BookmarkRecord> {
     const now = new Date().toISOString();
     const record: BookmarkRecord = {
-      id: uuidv4(),
+      id: randomUUID(),
       subaccountId: input.subaccountId,
       phoneNumberSid: input.phoneNumberSid,
       phoneNumber: input.phoneNumber,

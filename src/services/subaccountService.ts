@@ -1,4 +1,4 @@
-import { v4 as uuidv4 } from 'uuid';
+import { randomUUID } from 'crypto';
 import type { SubaccountRecord } from '../types/models.js';
 import type { FileStore } from '../store/fileStore.js';
 import type { SecretStore } from '../store/secretStore.js';
@@ -34,7 +34,7 @@ export class SubaccountService {
   async add(input: AddAccountInput): Promise<SubaccountRecord> {
     const now = new Date().toISOString();
     const record: SubaccountRecord = {
-      id: uuidv4(),
+      id: randomUUID(),
       friendlyName: input.friendlyName.trim(),
       accountSid: input.accountSid.trim(),
       createdAt: now,
