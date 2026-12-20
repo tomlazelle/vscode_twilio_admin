@@ -3,7 +3,7 @@
 ## Unreleased
 
 ### Added
-- New extension logo (a phone handset and code brackets in a speech bubble) for the Marketplace listing.
+- New extension logo (a phone handset beside a JSON document with a data orbit) for the Marketplace listing.
 
 ### Changed
 - Replaced the Activity Bar icon with an original design.
