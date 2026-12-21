@@ -1,6 +1,6 @@
 # Twilio Admin — Manage and Debug Twilio Directly in VS Code
 
-Inspect Twilio call and SMS logs, troubleshoot call failures, browse phone numbers, and configure webhooks without leaving VS Code.
+Inspect Twilio calls and SMS logs, troubleshoot call failures, browse phone numbers, and configure webhooks without leaving VS Code.
 
 Copy call diagnostics as JSON and paste them into Claude, GitHub Copilot, ChatGPT, or your preferred AI coding assistant for faster troubleshooting.
 
