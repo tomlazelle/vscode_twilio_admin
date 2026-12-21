@@ -62,7 +62,7 @@ Twilio Admin has no built-in AI integration and does not send anything to an AI 
 {
   "callSid": "CA00000000000000000000000000000000",
   "exportedAt": "2026-01-01T12:00:00.000Z",
-  "eventCount": 2,
+  "eventCount": 1,
   "events": [
     {
       "index": 1,
@@ -182,8 +182,8 @@ Some commands are also available from the view toolbars and right-click menus in
 
 | Command | Description |
 |---|---|
-| `Twilio Admin: Add Account` | Add a new Twilio subaccount |
-| `Twilio Admin: Edit Account` | Update a subaccount's name, SID, or auth token |
+| `Twilio Admin: Add Account` | Add a new Twilio account |
+| `Twilio Admin: Edit Account` | Update an account's name, SID, or auth token |
 | `Twilio Admin: Delete Account` | Remove an account and all its bookmarks |
 | `Twilio Admin: Browse Numbers` | Open the number browser for an account |
 | `Twilio Admin: Add Bookmark` | Bookmark a number (used by the **Bookmark** button in the number browser) |

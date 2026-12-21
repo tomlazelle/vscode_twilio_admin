@@ -80,7 +80,7 @@ This repository uses two GitHub Actions workflows for releases:
 - `.github/workflows/semantic-release.yml`
     - Trigger: push to `main`
     - Runs `semantic-release` to compute the next release, update changelog/version metadata, and publish a GitHub release.
-    - **Note:** this repository's default branch is `master`, so this workflow does not currently run. Releases are created manually (for example `gh release create v1.0.5 --target master --generate-notes`), which triggers the artifact workflow below.
+    - **Note:** this repository's default branch is `master`, so this workflow does not currently run. Releases are created manually (for example `gh release create v1.0.5 --target master --generate-notes`), which triggers the artifact workflow below. For the same reason, `CHANGELOG.md` is currently maintained by hand; if the workflow is switched to `master`, reconcile its format with the `@semantic-release/changelog` output first.
 
 - `.github/workflows/release-artifact.yml`
     - Trigger: published release (and manual `workflow_dispatch`)
