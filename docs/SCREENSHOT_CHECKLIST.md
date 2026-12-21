@@ -24,5 +24,5 @@ Use synthetic data (for example Twilio's test numbers, `example.com` webhooks) w
 
 - PNG, about 1200px wide or more, light and dark theme optional.
 - GIF or short video: under about 15 seconds, no more than a few MB.
-- Save under `docs/images/` (not `mockup/`, which is excluded from the package), and give each image descriptive alt text in the README.
+- Save under `docs/images/`, and give each image descriptive alt text in the README. Both `docs/` and `mockup/` are excluded from the extension package (see `.vscodeignore`), so images there do not bloat the VSIX.
 - Reference images by relative path; the Marketplace resolves them through the repository URL.
