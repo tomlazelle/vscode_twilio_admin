@@ -1,9 +1,10 @@
 {
   "name": "twilio-admin",
   "displayName": "Twilio Admin",
-  "description": "Manage Twilio subaccounts, phone numbers, and webhooks from VS Code",
+  "description": "Inspect Twilio call logs, copy JSON diagnostics, and manage phone numbers and webhooks directly in VS Code.",
   "version": "1.0.5",
   "publisher": "ThomasLaZelle",
+  "icon": "resources/icon.png",
   "engines": {
     "vscode": "^1.85.0"
   },
@@ -11,9 +12,22 @@
     "type": "git",
     "url": "git+https://github.com/tomlazelle/vscode_twilio_admin.git"
   },
+  "bugs": {
+    "url": "https://github.com/tomlazelle/vscode_twilio_admin/issues"
+  },
+  "homepage": "https://github.com/tomlazelle/vscode_twilio_admin#readme",
   "license": "Unlicense",
   "categories": [
     "Other"
+  ],
+  "keywords": [
+    "twilio",
+    "call logs",
+    "sms",
+    "webhooks",
+    "debugging",
+    "phone numbers",
+    "ai-assisted debugging"
   ],
   "activationEvents": [
     "onStartupFinished"
