@@ -2,6 +2,8 @@
 
 ## Unreleased
 
+## 1.1.0 - 2026-12-20
+
 ### Added
 - New extension logo (a phone handset and code brackets in a speech bubble) for the Marketplace listing.
 

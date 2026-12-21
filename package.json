@@ -2,7 +2,7 @@
   "name": "twilio-admin",
   "displayName": "Twilio Admin",
   "description": "Inspect Twilio call logs, copy JSON diagnostics, and manage phone numbers and webhooks directly in VS Code.",
-  "version": "1.0.5",
+  "version": "1.1.0",
   "publisher": "ThomasLaZelle",
   "icon": "resources/icon.png",
   "engines": {
